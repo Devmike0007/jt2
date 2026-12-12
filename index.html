@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1F4B">
+  <meta name="description" content="JTE Mag informe sur la vie des entreprises en République démocratique du Congo : journal TV, reportages, magazines et podcasts.">
+  <title>JTE Mag — La vie des entreprises, au plus près du public congolais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__brandline">Journal Télévisé des Entreprises &amp; Magazine</p>
+      <p class="topbar__headline"><span class="topbar__dot" aria-hidden="true"></span>À la une : dernier reportage en ligne</p>
+      <a class="topbar__member" href="#espace-membres">Espace membres</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#accueil" aria-label="JTE Mag, accueil">
+        <svg class="brand__mark" viewBox="0 0 52 52" role="img" aria-label="Emblème JTE Mag : lecture et microphone">
+          <rect x="2.5" y="2.5" width="47" height="47" rx="13" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 17.5h15a5 5 0 0 1 5 5v10H17a5 5 0 0 0-5 5v-20Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M22 23.5v5.2a4.2 4.2 0 0 0 8.4 0v-5.2M26.2 33v4M23 37h6.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="m18.5 20.5 5.5 3.2-5.5 3.2v-6.4Z" fill="currentColor"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__wordmark"><span>JTE</span> <span>Mag</span></span>
+          <span class="brand__tagline">JOURNAL TÉLÉVISÉ DES ENTREPRISES</span>
+        </span>
+      </a>
+
+      <button class="site-header__menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="html/journal.html">Journal TV</a>
+        <a href="html/reportages.html">Reportages</a>
+        <a href="html/magazines.html">Magazines</a>
+        <a href="html/scoops_podcasts.html">Scoops &amp; podcasts</a>
+        <a href="html/apropos.html">À propos</a>
+        <a class="button button--nav" href="#espace-membres">Espace client</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero__studio" aria-hidden="true">
+        <span class="hero__light hero__light--one"></span>
+        <span class="hero__light hero__light--two"></span>
+        <svg class="hero__camera" viewBox="0 0 360 300">
+          <path d="m222 114 83-48v151l-83-48" fill="#0B1F4B" fill-opacity=".72" stroke="#E7EDF5" stroke-opacity=".62" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="62" y="90" width="174" height="126" rx="17" fill="#0B1F4B" stroke="#E7EDF5" stroke-opacity=".75" stroke-width="6"/>
+          <circle cx="144" cy="153" r="44" fill="#07142F" stroke="#D62828" stroke-width="7"/>
+          <circle cx="144" cy="153" r="26" fill="#263d66" stroke="#E7EDF5" stroke-opacity=".6" stroke-width="4"/>
+          <path d="m144 216-31 70m31-70 31 70m-31-70v70" fill="none" stroke="#E7EDF5" stroke-opacity=".58" stroke-width="7" stroke-linecap="round"/>
+          <path d="M92 66h106" fill="none" stroke="#E7EDF5" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="210" cy="111" r="5" fill="#D62828"/>
+        </svg>
+        <span class="hero__studio-line"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">L'actualité des entreprises.</p>
+          <h1 class="hero__title" id="hero-title">L'entreprise<br><span>sous les projecteurs.</span></h1>
+          <p class="hero__description">Journaux télévisés, reportages d'enquête, magazines et podcasts sur la vie des entreprises congolaises.</p>
+          <ul class="hero__features" aria-label="Nos formats éditoriaux">
+            <li class="hero-feature">
+              <span class="hero-feature__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="m10 10 5 2.5-5 2.5v-5ZM8 3h8M8 22h8"/></svg></span>
+              <span><strong>Journal TV</strong><small>Chaque semaine</small></span>
+            </li>
+            <li class="hero-feature">
+              <span class="hero-feature__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/><path d="m15 17 2 2 4-5"/></svg></span>
+              <span><strong>Reportages</strong><small>Terrain &amp; enquête</small></span>
+            </li>
+            <li class="hero-feature">
+              <span class="hero-feature__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg></span>
+              <span><strong>Podcasts</strong><small>Scoops à écouter</small></span>
+            </li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <span class="hero__visual-ring"></span>
+          <span class="hero__visual-label">JTE<br>STUDIO</span>
+          <span class="hero__visual-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="container featured-section" id="journal-tv" aria-label="Dernière émission">
+      <article class="featured-card" id="featured-emission">
+        <div class="featured-card__content">
+          <span class="featured-card__label"><span aria-hidden="true"></span>Dernière émission</span>
+          <h2>Journal Télévisé des Entreprises <span>— Édition de la semaine</span></h2>
+          <div class="featured-card__meta">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><time datetime="2026-12-10">10 décembre 2026</time></span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>La rédaction</span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13 11 22l-9-9V2h11l7 7v4Z"/><circle cx="7" cy="7" r="1"/></svg>Journal TV</span>
+          </div>
+        </div>
+        <a class="button button--red featured-card__button" href="html/journal.html#derniere-edition">Découvrir l'édition <span aria-hidden="true">→</span></a>
+      </article>
+    </section>
+
+    <section class="section publications-section" id="publications" aria-labelledby="publications-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="publications-title"><span>Dernières</span> publications</h2>
+          <div class="category-filter" role="group" aria-label="Filtrer les publications par catégorie">
+            <button class="category-filter__chip is-active" type="button" data-filter="all" aria-pressed="true">Tous</button>
+            <button class="category-filter__chip" type="button" data-filter="journal-tv" aria-pressed="false">Journal TV</button>
+            <button class="category-filter__chip" type="button" data-filter="reportage" aria-pressed="false">Reportage</button>
+            <button class="category-filter__chip" type="button" data-filter="magazine" aria-pressed="false">Magazine</button>
+            <button class="category-filter__chip" type="button" data-filter="scoop" aria-pressed="false">Scoop</button>
+            <button class="category-filter__chip" type="button" data-filter="podcast" aria-pressed="false">Podcast</button>
+          </div>
+        </div>
+        <div class="article-grid" aria-live="polite">
+          <article class="article-card article-card--lead" data-category="journal-tv" data-video="true">
+            <div class="article-card__media">
+              <img src="assets/images/workers-factory.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Personnel d&rsquo;usine au travail, photo d&rsquo;illustration">
+              <span class="article-card__category">Journal TV</span>
+              <span class="article-card__ribbon">À la une</span>
+              <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
+              <span class="article-card__duration">12 min</span>
+            </div>
+            <div class="article-card__body">
+              <h3>Nominations : les nouvelles directions du secteur minier</h3>
+              <p class="article-card__description">Les principaux changements à la tête des entreprises minières et ce qu'ils annoncent pour le secteur.</p>
+              <div class="article-card__meta"><span>La rédaction</span><time datetime="2026-12-10">10 déc. 2026</time></div>
+              <a class="button button--nav article-card__link" href="#featured-emission">Voir le contenu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="reportage" data-video="true">
+            <div class="article-card__media">
+              <img src="assets/images/editorial-meeting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
+              <span class="article-card__category">Reportage</span>
+              <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
+              <span class="article-card__duration">08 min</span>
+            </div>
+            <div class="article-card__body">
+              <h3>Vie syndicale : où en est le dialogue social ?</h3>
+              <p class="article-card__description">Salariés, syndicats et employeurs : état des lieux des échanges et des attentes au travail.</p>
+              <div class="article-card__meta"><span>Patrick Ilunga</span><time datetime="2026-12-08">08 déc. 2026</time></div>
+              <a class="button button--nav article-card__link" href="#featured-emission">Voir le contenu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="magazine" data-video="true">
+            <div class="article-card__media">
+              <img src="assets/images/editorial-meeting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
+              <span class="article-card__category">Magazine</span>
+              <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
+              <span class="article-card__duration">15 min</span>
+            </div>
+            <div class="article-card__body">
+              <h3>Innovation locale : ces idées qui transforment le travail</h3>
+              <p class="article-card__description">Des initiatives congolaises apportent de nouvelles réponses aux défis des entreprises.</p>
+              <div class="article-card__meta"><span>Grâce Mbuyi</span><time datetime="2026-12-06">06 déc. 2026</time></div>
+              <a class="button button--nav article-card__link" href="#featured-emission">Voir le contenu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="scoop" data-video="false">
+            <div class="article-card__media">
+              <img src="assets/images/editorial-meeting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
+              <span class="article-card__category">Scoop</span>
+              <span class="article-card__duration">Article</span>
+            </div>
+            <div class="article-card__body">
+              <h3>Rémunérations : ce que révèle le dernier état des lieux</h3>
+              <p class="article-card__description">Repères sur les salaires, les conditions d'emploi et les réalités vécues par les travailleurs.</p>
+              <div class="article-card__meta"><span>La rédaction</span><time datetime="2026-12-04">04 déc. 2026</time></div>
+              <a class="button button--nav article-card__link" href="#featured-emission">Voir le contenu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="podcast" data-video="true">
+            <div class="article-card__media">
+              <img src="assets/images/podcast-microphone.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Micro de studio, photo d&rsquo;illustration d&rsquo;un podcast">
+              <span class="article-card__category">Podcast</span>
+              <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
+              <span class="article-card__duration">06 min</span>
+            </div>
+            <div class="article-card__body">
+              <h3>Dans les coulisses d'une entreprise qui recrute</h3>
+              <p class="article-card__description">Un échange sans détour sur les compétences recherchées et les parcours professionnels.</p>
+              <div class="article-card__meta"><span>Clarisse Mbala</span><time datetime="2026-12-02">02 déc. 2026</time></div>
+              <a class="button button--nav article-card__link" href="#featured-emission">Voir le contenu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="article-card" data-category="reportage" data-video="true">
+            <div class="article-card__media">
+              <img src="assets/images/workers-factory.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Personnel d&rsquo;usine au travail, photo d&rsquo;illustration">
+              <span class="article-card__category">Reportage</span>
+              <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
+              <span class="article-card__duration">10 min</span>
+            </div>
+            <div class="article-card__body">
+              <h3>Grève et reprise : comprendre les enjeux du terrain</h3>
+              <p class="article-card__description">Notre équipe décrypte les revendications et les pistes de dialogue dans le secteur.</p>
+              <div class="article-card__meta"><span>Patrick Ilunga</span><time datetime="2026-11-29">29 nov. 2026</time></div>
+              <a class="button button--nav article-card__link" href="#featured-emission">Voir le contenu <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="article-grid__empty" hidden>Aucune publication dans cette catégorie pour le moment.</p>
+      </div>
+    </section>
+
+    <section class="container values-section" id="a-propos" aria-labelledby="values-title">
+      <div class="values">
+        <div class="values__backdrop" aria-hidden="true"></div>
+        <h2 id="values-title">Pourquoi <span>JTE Mag ?</span></h2>
+        <div class="values__grid">
+          <article class="value">
+            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5M8 17h3"/><path d="m15 15 2 2 4-5"/></svg></span>
+            <h3>Information vérifiée</h3><p>Traitée et validée par la rédaction</p>
+          </article>
+          <article class="value">
+            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-5h6v5M8 10h.01M12 10h.01M16 10h.01"/></svg></span>
+            <h3>Ligne éditoriale claire</h3><p>Spécialisée dans la vie des entreprises</p>
+          </article>
+          <article class="value">
+            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/><circle cx="17" cy="17" r="3"/><path d="m19.2 19.2 2 2"/></svg></span>
+            <h3>Reportages terrain</h3><p>Une équipe envoyée sur place</p>
+          </article>
+          <article class="value">
+            <span class="value__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg></span>
+            <h3>Interaction</h3><p>Entreprises et public connectés</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container vision-section" aria-label="Mission et vision de JTE Mag">
+      <article class="vision-card">
+        <p class="vision-card__eyebrow">Notre mission</p>
+        <h2>Faire connaître les entreprises</h2>
+        <p>Informer le public congolais sur l'objet social des entreprises publiques et privées, ainsi que sur leur contribution à l'économie nationale.</p>
+      </article>
+      <article class="vision-card">
+        <p class="vision-card__eyebrow">Notre vision</p>
+        <h2>Élargir le champ de connaissance</h2>
+        <p>Rendre la vie des entreprises plus accessible grâce à des contenus journalistiques utiles, vérifiés et proches du public.</p>
+      </article>
+    </section>
+
+    <section class="section services-section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading section-heading--simple">
+          <h2 id="services-title">Nos services</h2>
+        </div>
+        <div class="service-grid">
+          <a class="service-card" href="html/journal.html">
+            <img src="assets/images/camera-reportage.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Cam&eacute;ra de reportage, photo d&rsquo;illustration">
+            <span class="service-card__label">Journal télévisé</span>
+          </a>
+          <a class="service-card" href="html/magazines.html">
+            <img src="assets/images/editorial-meeting.jpg" width="600" height="800" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
+            <span class="service-card__label">Magazine d'interaction</span>
+          </a>
+          <a class="service-card" href="html/reportages.html">
+            <img src="assets/images/workers-factory.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Personnel d&rsquo;usine au travail, photo d&rsquo;illustration">
+            <span class="service-card__label">Reportages d'enquête</span>
+          </a>
+          <a class="service-card" href="html/scoops_podcasts.html">
+            <img src="assets/images/podcast-microphone.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Micro de studio, photo d&rsquo;illustration d&rsquo;un podcast">
+            <span class="service-card__label">Scoops &amp; podcasts</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="client-cta" id="espace-membres" aria-labelledby="client-cta-title">
+      <div class="container client-cta__inner">
+        <div>
+          <h2 id="client-cta-title">Vous êtes une entreprise ?</h2>
+          <p>Créez votre profil, soumettez une demande de service (journal, magazine, reportage ou enquête) et suivez votre projet en toute simplicité.</p>
+        </div>
+        <div class="client-cta__actions">
+          <a class="button button--red" href="#contact">Créer mon profil client</a>
+          <a class="button button--outline" href="#contact">Se connecter</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container trust-section" aria-label="Engagements JTE Mag">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+        <span><strong>Accès sécurisé</strong><small>Données protégées</small></span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-13h-7l1-7Z"/></svg>
+        <span><strong>Rapide &amp; léger</strong><small>Pensé pour la rapidité</small></span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="14" height="12" rx="2"/><path d="M6 19h6M9 15v4M18 8h4v11h-7v-4h3z"/></svg>
+        <span><strong>Multi-appareils</strong><small>Mobile, tablette, ordinateur</small></span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 15l4-4 3 3 6-7"/><path d="M16 7h4v4"/></svg>
+        <span><strong>Traçabilité</strong><small>Historique des publications</small></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#accueil" aria-label="JTE Mag, accueil">
+            <svg class="brand__mark" viewBox="0 0 52 52" role="img" aria-label="Emblème JTE Mag">
+              <rect x="2.5" y="2.5" width="47" height="47" rx="13" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 17.5h15a5 5 0 0 1 5 5v10H17a5 5 0 0 0-5 5v-20Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M22 23.5v5.2a4.2 4.2 0 0 0 8.4 0v-5.2M26.2 33v4M23 37h6.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="m18.5 20.5 5.5 3.2-5.5 3.2v-6.4Z" fill="currentColor"/>
+            </svg>
+            <span class="brand__text"><span class="brand__wordmark"><span>JTE</span> <span>Mag</span></span><span class="brand__tagline">JOURNAL TÉLÉVISÉ DES ENTREPRISES</span></span>
+          </a>
+          <p class="footer-brand__tagline">La vie des entreprises, au plus près du public congolais.</p>
+          <div class="social-links" aria-label="Réseaux sociaux">
+            <a href="#contact" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 8h-2a2 2 0 0 0-2 2v2H9v3h2v6h3v-6h2l1-3h-3v-2h3V7a3 3 0 0 0-3-3h-1"/></svg></a>
+            <a href="#contact" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="#contact" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12s0-3.5-.5-5a2.5 2.5 0 0 0-1.7-1.7C18.3 5 12 5 12 5s-6.3 0-7.8.4A2.5 2.5 0 0 0 2.5 7C2 8.5 2 12 2 12s0 3.5.5 5a2.5 2.5 0 0 0 1.7 1.7C5.7 19 12 19 12 19s6.3 0 7.8-.4a2.5 2.5 0 0 0 1.7-1.7c.5-1.4.5-4.9.5-4.9Z"/><path d="m10 9 5 3-5 3V9Z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h2>Liens rapides</h2>
+          <a href="#accueil">Accueil</a><a href="html/journal.html">Journal TV</a><a href="html/magazines.html">Magazines</a><a href="html/reportages.html">Reportages</a><a href="html/scoops_podcasts.html">Scoops &amp; podcasts</a><a href="#services">Nos services</a><a href="html/apropos.html">À propos</a>
+        </div>
+        <div class="footer-links">
+          <h2>Espace membres</h2>
+          <a href="#espace-membres">Connexion</a><a href="#espace-membres">Tableau de bord</a><a href="#services">Médiathèque</a>
+        </div>
+        <div class="footer-newsletter" id="contact">
+          <h2>Contact / Newsletter</h2>
+          <p>Recevez les dernières actualités de la vie des entreprises.</p>
+          <div class="newsletter-form">
+            <label class="visually-hidden" for="newsletter-email">Votre adresse e-mail</label>
+            <input id="newsletter-email" name="email" type="email" placeholder="Votre adresse e-mail" required>
+            <button type="button">S'abonner</button>
+          </div>
+        </div>
+      </div>
+      <p class="site-footer__credits">Photos d’illustration : Dylan Gillis, Siddharth Govindan, Nathan Dumlao et Israel Palacio / <a href="https://unsplash.com/license">Unsplash, licence</a>.</p>
+      <p class="site-footer__copyright">© 2026 JTE Mag. Tous droits réservés. Réalisé par Espoir Compagnie.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".site-header__menu");
+    const siteNav = document.querySelector("#site-nav");
+
+    menuButton.addEventListener("click", () => {
+      const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isExpanded));
+      menuButton.setAttribute("aria-label", isExpanded ? "Ouvrir le menu" : "Fermer le menu");
+      siteNav.classList.toggle("is-open", !isExpanded);
+    });
+
+    siteNav.addEventListener("click", (event) => {
+      if (event.target.closest("a")) {
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Ouvrir le menu");
+        siteNav.classList.remove("is-open");
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Ouvrir le menu");
+        siteNav.classList.remove("is-open");
+        menuButton.focus();
+      }
+    });
+
+    const filterButtons = document.querySelectorAll(".category-filter__chip");
+    const articleCards = document.querySelectorAll(".article-card");
+    const emptyMessage = document.querySelector(".article-grid__empty");
+
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const selectedCategory = button.dataset.filter;
+        let visibleCount = 0;
+
+        filterButtons.forEach((chip) => {
+          const isActive = chip === button;
+          chip.classList.toggle("is-active", isActive);
+          chip.setAttribute("aria-pressed", String(isActive));
+        });
+
+        articleCards.forEach((card) => {
+          const isVisible = selectedCategory === "all" || card.dataset.category === selectedCategory;
+          card.hidden = !isVisible;
+          if (isVisible) visibleCount += 1;
+        });
+
+        emptyMessage.hidden = visibleCount > 0;
+      });
+    });
+  </script>
+</body>
+</html>
